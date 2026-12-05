@@ -11,6 +11,7 @@ services:
       MYSQL_ROOT_PASSWORD: 123
     volumes:
       - mariadb-data:/var/lib/mysql
+      - /srv/hrms/docker/my.cnf:/home/frappe/.my.cnf:ro
 
   redis:
     image: redis:alpine
